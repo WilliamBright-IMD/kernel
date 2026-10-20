@@ -2286,6 +2286,12 @@ S:	Maintained
 F:	Documentation/devicetree/bindings/media/i2c/onnn,ar0521.yaml
 F:	drivers/media/i2c/ar0521.c
 
+AR1335 ONSEMI CAMERA SENSOR DRIVER
+M:	William Bright <william.bright@imd-tec.com>
+L:	linux-media@vger.kernel.org
+S:	Maintained
+F:	Documentation/devicetree/bindings/media/i2c/onnn,ar1335.yaml
+
 ARASAN NAND CONTROLLER DRIVER
 M:	Miquel Raynal <miquel.raynal@bootlin.com>
 R:	Michal Simek <michal.simek@amd.com>
